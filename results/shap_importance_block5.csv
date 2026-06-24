@@ -1,0 +1,18 @@
+feature,mean_abs_shap,rank,display_name
+yield_lag1,0.3189108091662229,1,Yield lag-1 (prior year)
+time_trend,0.04112187156419271,2,Time trend
+ndvi_deviation,0.015512898634456146,3,NDVI deviation
+Sand,0.01297698699909611,4,Sand content
+lst_peak_c,0.008774785733780165,5,LST peak (Jun–Aug)
+NDVI_late,0.00828346831620027,6,NDVI late (Sep–Oct)
+NDVI_peak,0.007858156845000158,7,NDVI peak (Jun–Aug)
+pH,0.007086149149239845,8,Soil pH
+Clay,0.006759552522133364,9,Clay content
+Rain_early,0.006414383046332405,10,Rainfall early (Apr–May)
+CEC,0.0060393565002584354,11,Cation exchange capacity
+Temp_peak,0.0055050580397236785,12,Air temp peak (Jun–Aug)
+Rain_main,0.005242108747538235,13,Rainfall main (Jun–Aug)
+SOC,0.005094226381556252,14,Soil organic carbon
+Temp_mean,0.0047635501718114115,15,Air temp mean (Apr–Oct)
+NDVI_early,0.004683830572064676,16,NDVI early (Apr–May)
+Rain_late,0.0033289383629907486,17,Rainfall late (Sep–Oct)

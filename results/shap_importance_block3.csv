@@ -1,0 +1,12 @@
+feature,mean_abs_shap,rank,display_name
+time_trend,0.162964423040328,1,Time trend
+Temp_mean,0.0667868021168612,2,Air temp mean (Apr–Oct)
+Rain_main,0.054637336029724204,3,Rainfall main (Jun–Aug)
+NDVI_late,0.04327597402672748,4,NDVI late (Sep–Oct)
+ndvi_deviation,0.042716165183914113,5,NDVI deviation
+Temp_peak,0.026625272093812494,6,Air temp peak (Jun–Aug)
+Rain_late,0.024148687197111225,7,Rainfall late (Sep–Oct)
+NDVI_early,0.023141416686803373,8,NDVI early (Apr–May)
+lst_peak_c,0.022884917089229087,9,LST peak (Jun–Aug)
+Rain_early,0.018349893850269056,10,Rainfall early (Apr–May)
+NDVI_peak,0.01593625910596254,11,NDVI peak (Jun–Aug)

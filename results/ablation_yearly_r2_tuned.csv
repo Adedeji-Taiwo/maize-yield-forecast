@@ -1,0 +1,115 @@
+Block,Year,R2
+Block 0 (NDVI only),2004,0.1782
+Block 0 (NDVI only),2005,0.447
+Block 0 (NDVI only),2006,0.3415
+Block 0 (NDVI only),2007,0.2752
+Block 0 (NDVI only),2008,0.0292
+Block 0 (NDVI only),2009,0.1212
+Block 0 (NDVI only),2010,-0.1534
+Block 0 (NDVI only),2011,0.0385
+Block 0 (NDVI only),2012,0.0614
+Block 0 (NDVI only),2013,-0.0981
+Block 0 (NDVI only),2014,-0.1921
+Block 0 (NDVI only),2015,0.1152
+Block 0 (NDVI only),2016,-0.184
+Block 0 (NDVI only),2017,0.2087
+Block 0 (NDVI only),2018,0.3028
+Block 0 (NDVI only),2019,0.4327
+Block 0 (NDVI only),2020,0.3288
+Block 0 (NDVI only),2021,0.3509
+Block 0 (NDVI only),2022,0.1813
+Block 1 (+CHIRPS),2004,0.1655
+Block 1 (+CHIRPS),2005,0.4134
+Block 1 (+CHIRPS),2006,0.3491
+Block 1 (+CHIRPS),2007,0.4346
+Block 1 (+CHIRPS),2008,0.0857
+Block 1 (+CHIRPS),2009,0.1631
+Block 1 (+CHIRPS),2010,-0.1387
+Block 1 (+CHIRPS),2011,0.0588
+Block 1 (+CHIRPS),2012,0.1986
+Block 1 (+CHIRPS),2013,0.1322
+Block 1 (+CHIRPS),2014,-0.364
+Block 1 (+CHIRPS),2015,0.0727
+Block 1 (+CHIRPS),2016,-0.3481
+Block 1 (+CHIRPS),2017,0.2334
+Block 1 (+CHIRPS),2018,0.2628
+Block 1 (+CHIRPS),2019,0.4555
+Block 1 (+CHIRPS),2020,0.2794
+Block 1 (+CHIRPS),2021,0.4735
+Block 1 (+CHIRPS),2022,0.2492
+Block 2 (+ERA5),2004,0.384
+Block 2 (+ERA5),2005,0.576
+Block 2 (+ERA5),2006,0.4738
+Block 2 (+ERA5),2007,0.5366
+Block 2 (+ERA5),2008,0.1236
+Block 2 (+ERA5),2009,0.2405
+Block 2 (+ERA5),2010,-0.087
+Block 2 (+ERA5),2011,0.0588
+Block 2 (+ERA5),2012,0.2463
+Block 2 (+ERA5),2013,0.1695
+Block 2 (+ERA5),2014,-0.2655
+Block 2 (+ERA5),2015,0.1328
+Block 2 (+ERA5),2016,-0.4048
+Block 2 (+ERA5),2017,0.2639
+Block 2 (+ERA5),2018,0.2996
+Block 2 (+ERA5),2019,0.4492
+Block 2 (+ERA5),2020,0.3263
+Block 2 (+ERA5),2021,0.475
+Block 2 (+ERA5),2022,0.2412
+Block 3 (+LST),2004,0.3561
+Block 3 (+LST),2005,0.5839
+Block 3 (+LST),2006,0.4286
+Block 3 (+LST),2007,0.5315
+Block 3 (+LST),2008,0.1083
+Block 3 (+LST),2009,0.2717
+Block 3 (+LST),2010,-0.0357
+Block 3 (+LST),2011,0.0555
+Block 3 (+LST),2012,0.2593
+Block 3 (+LST),2013,0.1727
+Block 3 (+LST),2014,-0.2976
+Block 3 (+LST),2015,0.1138
+Block 3 (+LST),2016,-0.3468
+Block 3 (+LST),2017,0.3092
+Block 3 (+LST),2018,0.3108
+Block 3 (+LST),2019,0.4506
+Block 3 (+LST),2020,0.3757
+Block 3 (+LST),2021,0.3867
+Block 3 (+LST),2022,0.2677
+Block 4 (+Soil),2004,0.3352
+Block 4 (+Soil),2005,0.573
+Block 4 (+Soil),2006,0.6355
+Block 4 (+Soil),2007,0.6797
+Block 4 (+Soil),2008,0.2834
+Block 4 (+Soil),2009,0.3828
+Block 4 (+Soil),2010,0.1894
+Block 4 (+Soil),2011,0.1413
+Block 4 (+Soil),2012,0.4025
+Block 4 (+Soil),2013,0.4285
+Block 4 (+Soil),2014,-0.2853
+Block 4 (+Soil),2015,-0.0463
+Block 4 (+Soil),2016,-0.469
+Block 4 (+Soil),2017,0.5315
+Block 4 (+Soil),2018,0.7123
+Block 4 (+Soil),2019,0.7846
+Block 4 (+Soil),2020,0.7937
+Block 4 (+Soil),2021,0.7971
+Block 4 (+Soil),2022,0.4585
+Block 5 (+yield lag),2004,0.7709
+Block 5 (+yield lag),2005,0.8687
+Block 5 (+yield lag),2006,0.9265
+Block 5 (+yield lag),2007,0.9027
+Block 5 (+yield lag),2008,0.4312
+Block 5 (+yield lag),2009,0.1713
+Block 5 (+yield lag),2010,0.2843
+Block 5 (+yield lag),2011,0.133
+Block 5 (+yield lag),2012,0.6994
+Block 5 (+yield lag),2013,0.4399
+Block 5 (+yield lag),2014,-0.7622
+Block 5 (+yield lag),2015,0.0316
+Block 5 (+yield lag),2016,-0.7301
+Block 5 (+yield lag),2017,0.316
+Block 5 (+yield lag),2018,0.9394
+Block 5 (+yield lag),2019,0.9677
+Block 5 (+yield lag),2020,0.9387
+Block 5 (+yield lag),2021,0.8631
+Block 5 (+yield lag),2022,0.6353

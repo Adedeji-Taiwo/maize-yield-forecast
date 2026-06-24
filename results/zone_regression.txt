@@ -1,0 +1,12 @@
+Zone-level RMSE ~ Yield CV regression
+==================================================
+n = 6 zones
+
+Pearson r (RMSE ~ yield_cv):      0.9607  (p = 0.0023)
+Pearson r (RMSE ~ mean_rainfall): -0.3966  (p = 0.4363)
+
+OLS: RMSE = 0.0147 * yield_cv + 0.0243
+R² = 0.9229
+
+Interpretation for manuscript Section 4.3:
+Strong positive relationship: zones with higher yield variability (CV) are systematically harder to forecast. A 10-percentage-point increase in CV is associated with approximately 0.147 t ha⁻¹ higher RMSE.
