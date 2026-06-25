@@ -107,7 +107,7 @@ All generated tables and figures are saved in the `results/` and `figures/` dire
 @article{michael2025maize,
   title   = {Operational Value of Earth Observation and Reanalysis Predictors for Subnational Maize Yield Forecasting in Nigeria},
   author  = {Michael, Taiwo Adedeji and Oludayo, Adeyeye Daniel and Olamide, Oladeji Qudus and Samuel, Olaniyi Bolaji},
-  year    = {2025},
+  year    = {2026},
   doi     = {10.5281/zenodo.20591261},
   note    = {Preprint available at https://doi.org/10.5281/zenodo.20591261}
 }
